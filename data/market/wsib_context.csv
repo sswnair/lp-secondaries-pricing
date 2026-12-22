@@ -1,0 +1,12 @@
+measure,as_of,value,source,page,location
+ctf_market_value,2026-09-30,196249902697,"WSIB, Quarterly Report, September 30, 2026",4,CTF Allocation & Historical
+pe_market_value,2026-09-30,54074619829,"WSIB, Quarterly Report, September 30, 2026",4,CTF Allocation & Historical
+pe_share,2026-09-30,0.276,"WSIB, Quarterly Report, September 30, 2026",4,CTF Allocation & Historical
+pe_range_low,2026-09-30,0.18,"WSIB, Quarterly Report, September 30, 2026",4,CTF Allocation & Historical (range chart)
+pe_range_high,2026-09-30,0.28,"WSIB, Quarterly Report, September 30, 2026",4,CTF Allocation & Historical (range chart)
+pe_return_1y,2026-09-30,0.0897,"WSIB, Quarterly Report, September 30, 2026",5,CTF Performance
+pe_return_3y,2026-09-30,0.0960,"WSIB, Quarterly Report, September 30, 2026",5,CTF Performance
+pe_return_5y,2026-09-30,0.0703,"WSIB, Quarterly Report, September 30, 2026",5,CTF Performance
+pe_return_10y,2026-09-30,0.1364,"WSIB, Quarterly Report, September 30, 2026",5,CTF Performance
+pe_benchmark_10y,2026-09-30,0.1585,"WSIB, Quarterly Report, September 30, 2026",5,CTF Performance (MSCI ACWI IMI lagged one quarter + 300 bps)
+assumed_return,,0.0725,"Washington Office of the State Actuary, 2024 Actuarial Valuation Report, Summary of Key Results",,"ESSB 5357 (Chapter 381, Laws of 2025) set the assumed investment return to 7.25% in all plans except LEOFF Plan 2 (7.00%)"

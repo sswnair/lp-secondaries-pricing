@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lp-secondaries-pricing"
+version = "0.1.0"
+description = "Prices LP interests in buyout funds for a secondary sale, from WSIB's fund-level reports and Jefferies' published secondary prices"
+readme = "README.md"
+authors = [{ name = "Sanjay Nair" }]
+requires-python = ">=3.10"
+dependencies = [
+    "certifi",
+    "numpy>=1.24",
+    "pandas>=2.2",
+    "scipy>=1.11",
+]
+
+[project.optional-dependencies]
+pdf = ["pdfplumber>=0.11"]
+dev = ["pytest>=7"]
+
+[project.scripts]
+secondaries = "secondaries.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

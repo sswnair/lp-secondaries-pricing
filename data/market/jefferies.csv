@@ -1,0 +1,49 @@
+measure,period,as_of,strategy,age_bucket,value,report,page,location
+price,H1 2022,2022-06-30,buyout,all,0.91,July 2023,6,Fig. 5
+price,H1 2022,2022-06-30,all,all,0.86,July 2023,6,Fig. 5
+price,H2 2022,2022-12-31,buyout,all,0.84,July 2023,6,Fig. 5
+price,H2 2022,2022-12-31,all,all,0.78,July 2023,6,Fig. 5
+price,FY 2022,2022-12-31,buyout,all,0.87,January 2024,5,Fig. 3
+price,FY 2022,2022-12-31,all,all,0.81,January 2023,5,text
+price,H1 2022,2022-06-30,all,0-3,1.01,January 2023,6,Fig. 4
+price,H1 2022,2022-06-30,all,4-6,0.98,January 2023,6,Fig. 4
+price,H1 2022,2022-06-30,all,7-9,0.86,January 2023,6,Fig. 4
+price,H1 2022,2022-06-30,all,10-12,0.76,January 2023,6,Fig. 4
+price,H1 2022,2022-06-30,all,13+,0.75,January 2023,6,Fig. 4
+price,H2 2022,2022-12-31,all,0-3,0.87,January 2023,6,Fig. 4
+price,H2 2022,2022-12-31,all,4-6,0.83,January 2023,6,Fig. 4
+price,H2 2022,2022-12-31,all,7-9,0.82,January 2023,6,Fig. 4
+price,H2 2022,2022-12-31,all,10-12,0.75,January 2023,6,Fig. 4
+price,H2 2022,2022-12-31,all,13+,0.62,January 2023,6,Fig. 4
+price,H1 2023,2023-06-30,buyout,all,0.90,July 2023,6,text
+price,H1 2023,2023-06-30,all,all,0.84,July 2023,6,text
+price,H2 2023,2023-12-31,buyout,all,0.92,July 2024,6,Fig. 5
+price,H2 2023,2023-12-31,all,all,0.85,July 2024,6,Fig. 5
+price,FY 2023,2023-12-31,buyout,all,0.91,January 2024,5,text
+price,FY 2023,2023-12-31,all,all,0.85,January 2024,5,text
+price,FY 2023,2023-12-31,buyout,0-3,0.99,January 2024,6,Fig. 4
+price,FY 2023,2023-12-31,buyout,4-6,0.93,January 2024,6,Fig. 4
+price,FY 2023,2023-12-31,buyout,7-9,0.84,January 2024,6,Fig. 4
+price,FY 2023,2023-12-31,buyout,10-12,0.76,January 2024,6,Fig. 4
+price,FY 2023,2023-12-31,buyout,13+,0.68,January 2024,6,Fig. 4
+price,H1 2024,2024-06-30,buyout,all,0.94,July 2024,6,text
+price,H1 2024,2024-06-30,all,all,0.88,July 2024,6,text
+price,FY 2024,2024-12-31,buyout,all,0.94,January 2025,5,text
+price,FY 2024,2024-12-31,all,all,0.89,January 2025,5,text
+price,FY 2024,2024-12-31,buyout,0-3,0.99,January 2025,6,Fig. 4
+price,FY 2024,2024-12-31,buyout,4-6,0.96,January 2025,6,Fig. 4
+price,FY 2024,2024-12-31,buyout,7-9,0.88,January 2025,6,Fig. 4
+price,FY 2024,2024-12-31,buyout,10-12,0.79,January 2025,6,Fig. 4
+price,FY 2024,2024-12-31,buyout,13+,0.70,January 2025,6,Fig. 4
+price,H1 2025,2025-06-30,buyout,all,0.94,July 2025,6,text
+price,H1 2025,2025-06-30,all,all,0.90,July 2025,6,text
+price,FY 2025,2025-12-31,buyout,all,0.92,July 2026,5,Fig. 2
+price,FY 2025,2025-12-31,all,all,0.87,July 2026,5,Fig. 2
+price,H1 2026,2026-06-30,buyout,all,0.91,July 2026,5,text
+price,H1 2026,2026-06-30,all,all,0.87,July 2026,5,text
+deferral_share,FY 2022,2022-12-31,all,all,0.35,January 2023,6,text
+deferral_share,H1 2023,2023-06-30,all,all,0.30,July 2023,5,text
+deferral_share,H1 2024,2024-06-30,all,all,0.20,July 2024,5,text
+deferral_share,FY 2024,2024-12-31,all,all,0.20,January 2025,6,text
+deferral_share,H1 2026,2026-06-30,all,all,0.26,July 2026,6,text
+deferral_uplift,FY 2024,2024-12-31,all,all,0.04,January 2025,6,text
